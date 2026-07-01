@@ -94,6 +94,8 @@
   }
   @keyframes spin{to{transform:translateX(-50%) rotate(360deg)}}
   header .inner{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center}
+  .brand-logo{width:clamp(150px,26vw,210px);height:auto;margin-bottom:22px;
+    filter:drop-shadow(0 6px 22px rgba(236,0,140,.35))}
   header h1{
     font-weight:900;letter-spacing:-.02em;line-height:1.04;
     font-size:clamp(2.7rem,7.5vw,5rem);
@@ -273,6 +275,7 @@
   <header>
     <div class="ring" aria-hidden="true"></div>
     <div class="inner">
+      <img src="logo-chasifa.png" alt="חשיפה" class="brand-logo reveal" />
       <span class="label reveal"><span class="pulse"></span>הכנות · CLAUDE&nbsp;CODE</span>
       <h1 class="reveal">בואו <span class="grad-text">נתכונן</span><span class="h1-underline" aria-hidden="true"></span></h1>
       <p class="sub reveal">לפני שמתחילים בקורס — נוודא שהכל מותקן ומוכן. סמנו כל שלב שהשלמתם, והנורה תידלק כשהכל ירוק.</p>
